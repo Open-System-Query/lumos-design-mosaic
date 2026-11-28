@@ -1,0 +1,66 @@
+{
+  "id": "mosaic",
+  "name": "Mosaic",
+  "author": "Open System Query",
+  "version": "1.0.0",
+  "description": "Flat live-tile canvas and bold editorial typography.",
+  "launcher": "mosaic",
+  "desktopShell": "mosaic",
+  "statusBar": "standard",
+  "keyboard": "flat",
+  "toasts": "top_banner",
+  "lockScreen": "editorial",
+  "actionCenter": "tiles",
+  "taskSwitcher": "cards",
+  "tileGapDp": 10,
+  "statusBarHeightDp": 34,
+  "showTileBorders": false,
+  "showKeyboardBorders": false,
+  "accentPalette": [
+    { "id": "dragonfruit", "name": "Dragonfruit", "hex": "#D10878" },
+    { "id": "apple", "name": "Apple", "hex": "#529E16" },
+    { "id": "blueberry", "name": "Blueberry", "hex": "#1E64D8" },
+    { "id": "mango", "name": "Mango", "hex": "#F06418" },
+    { "id": "banana", "name": "Banana", "hex": "#D9A100" },
+    { "id": "peach", "name": "Peach", "hex": "#EB6D52" },
+    { "id": "strawberry", "name": "Strawberry", "hex": "#DC1D38" },
+    { "id": "cherry", "name": "Cherry", "hex": "#9C0A2E" },
+    { "id": "raspberry", "name": "Raspberry", "hex": "#DE5C9D" },
+    { "id": "watermelon", "name": "Watermelon", "hex": "#E23C59" },
+    { "id": "kiwi", "name": "Kiwi", "hex": "#7EB81E" },
+    { "id": "lime", "name": "Lime", "hex": "#098412" },
+    { "id": "avocado", "name": "Avocado", "hex": "#5C7C4B" },
+    { "id": "juniper", "name": "Juniper", "hex": "#0B9999" },
+    { "id": "huckleberry", "name": "Huckleberry", "hex": "#1B8FD6" },
+    { "id": "plum", "name": "Plum", "hex": "#8A1FE0" },
+    { "id": "grape", "name": "Grape", "hex": "#6024D8" },
+    { "id": "blackberry", "name": "Blackberry", "hex": "#4B326B" },
+    { "id": "fig", "name": "Fig", "hex": "#745068" },
+    { "id": "coconut", "name": "Coconut", "hex": "#8B5A3C" }
+  ],
+  "personalizationSettings": [
+    {
+      "id": "mosaic.accent",
+      "kind": "accent_swatches",
+      "section": "ACCENT COLOR",
+      "label": "Accent color",
+      "description": "Highlight color for Mosaic tiles, headers, and active controls"
+    },
+    {
+      "id": "mosaic.start_gutter",
+      "kind": "toggle",
+      "section": "START SCREEN",
+      "label": "App list right margin",
+      "description": "Reserved right margin for the App list arrow",
+      "defaultValue": "true"
+    },
+    {
+      "id": "mosaic.start_background",
+      "kind": "action_link",
+      "section": "START SCREEN",
+      "label": "Start background",
+      "description": "Choose from Photos",
+      "targetRoute": "photos"
+    }
+  ]
+}

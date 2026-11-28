@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>LUMOS.Design.Mosaic</RootNamespace>
+    <AssemblyName>LUMOS.Design.Mosaic</AssemblyName>
+    <IsAotCompatible>true</IsAotCompatible>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\LUMOS\Source\LUMOS.UI\LUMOS.UI.csproj" />
+  </ItemGroup>
+</Project>
