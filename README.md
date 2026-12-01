@@ -1,6 +1,6 @@
 # LUMOS-Design-Mosaic
 
-Live-tile **Mosaic** design pack for [LUMOS](https://github.com/Open-System-Query/LUMOS) and [LUMUI](https://github.com/open-system-query/lumui), spanning smartphone and widescreen desktop modes.
+Live-tile **Mosaic** design pack for [LUMOS](https://github.com/Open-System-Query/lumos) and [LUMUI](https://github.com/open-system-query/lumui), spanning smartphone and widescreen desktop modes.
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
@@ -23,7 +23,7 @@ Live-tile **Mosaic** design pack for [LUMOS](https://github.com/Open-System-Quer
 ## Using or Extending Mosaic
 
 - **Switch live:** Open **Settings → Theme → Presentation** in LUMOS and choose **Mosaic**, or mix individual Mosaic components (such as Home screen, App drawer, Notification shade, or Lock screen) with any other design pack.
-- **Create a custom variant:** Copy [Packs/mosaic.presentation.json](Packs/mosaic.presentation.json), adjust any of the 14 component slots or `accentPalette` entries, and place it in `/data/lumos/presentations/` on your device (or import it into [LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion)).
+- **Create a custom variant:** Copy [Packs/mosaic.presentation.json](Packs/mosaic.presentation.json), adjust any of the 14 component slots or `accentPalette` entries, and place it in `/data/lumos/presentations/` on your device (or import it into [LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion)).
 
 ## Building
 
@@ -33,10 +33,10 @@ dotnet build LUMOS-Design-Mosaic.slnx -c Release
 
 ## Related Repositories
 
-- **[LUMOS](https://github.com/Open-System-Query/LUMOS):** Core mobile operating system.
+- **[LUMOS](https://github.com/Open-System-Query/lumos):** Core mobile operating system.
 - **[LUMUI](https://github.com/open-system-query/lumui):** General-purpose semantic UI framework.
-- **[LUMOS-Design-Aura](https://github.com/Open-System-Query/LUMOS-Design-Aura):** Aura presentation pack.
-- **[LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion):** Cross-platform desktop companion window.
+- **[LUMOS-Design-Aura](https://github.com/Open-System-Query/lumos-design-aura):** Aura presentation pack.
+- **[LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion):** Cross-platform desktop companion window.
 
 ## License
 
